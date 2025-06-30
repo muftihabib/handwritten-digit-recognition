@@ -45,14 +45,5 @@ The CNN model consists of the following layers:
 - Each image is 28×28 pixels, grayscale
 - Labels range from 0 to 9
 
-> Downloaded automatically using `keras.datasets.mnist`
 
----
-
-## 🚀 How to Run
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/yourusername/mnist-digit-recognition.git
-   cd mnist-digit-recognition
 
