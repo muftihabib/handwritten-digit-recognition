@@ -46,7 +46,7 @@ The pre-trained CNN ships in `models/cnn.pt`. Drawings are preprocessed the way 
 ├── docs/            # static in-browser demo (served by GitHub Pages)
 ├── webapp/          # Flask app + drawing UI
 ├── tools/           # export_weights.py (PyTorch -> browser)
-├── .github/workflows/ # CI tests + Pages deploy
+├── .github/workflows/ # CI tests
 ├── models/cnn.pt    # pre-trained weights used by the web app
 ├── train.py         # CLI entry point
 ├── tests/           # pytest unit tests
