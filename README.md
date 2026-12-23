@@ -1,6 +1,6 @@
 # MNIST Handwritten Digit Recognition (PyTorch)
 
-[![CI](https://github.com/muftihabib/Deep-Learning/actions/workflows/ci.yml/badge.svg)](https://github.com/muftihabib/Deep-Learning/actions/workflows/ci.yml) [![Live demo](https://img.shields.io/badge/demo-live-38bdf8)](https://muftihabib.github.io/Deep-Learning/)
+[![CI](https://github.com/muftihabib/handwritten-digit-recognition/actions/workflows/ci.yml/badge.svg)](https://github.com/muftihabib/handwritten-digit-recognition/actions/workflows/ci.yml) [![Live demo](https://img.shields.io/badge/demo-live-38bdf8)](https://muftihabib.github.io/handwritten-digit-recognition/)
 
 Classify handwritten digits (0–9) from the [MNIST](http://yann.lecun.com/exdb/mnist/) dataset with three PyTorch models of increasing capacity, trained and evaluated through one reproducible pipeline.
 
@@ -22,7 +22,7 @@ Misclassified test digits are in `results/<model>/misclassified.png`. Per-model 
 
 ## Live demo (GitHub Pages)
 
-**https://muftihabib.github.io/Deep-Learning/** — runs entirely in the browser (the CNN is re-implemented in ~100 lines of dependency-free JavaScript, `docs/mnist.js`, with weights exported by `tools/export_weights.py`). On 300 test digits it agrees with the PyTorch model on every prediction.
+**https://muftihabib.github.io/handwritten-digit-recognition/** — runs entirely in the browser (the CNN is re-implemented in ~100 lines of dependency-free JavaScript, `docs/mnist.js`, with weights exported by `tools/export_weights.py`). On 300 test digits it agrees with the PyTorch model on every prediction.
 
 ## Web demo (Flask, local)
 
