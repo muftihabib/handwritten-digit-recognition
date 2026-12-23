@@ -1,0 +1,42 @@
+{
+  "model": "logreg",
+  "params": 7850,
+  "epochs": 5,
+  "lr": 0.001,
+  "optimizer": "adam",
+  "seed": 42,
+  "test_loss": 0.27147654362916945,
+  "test_acc": 0.9241,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.4578265248966217,
+      "val_loss": 0.3302536376953125,
+      "val_acc": 0.9067
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.3039504654312134,
+      "val_loss": 0.31358068656921384,
+      "val_acc": 0.9112
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.2846567902755737,
+      "val_loss": 0.2997339253902435,
+      "val_acc": 0.9159
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.27559660340309144,
+      "val_loss": 0.2997625497341156,
+      "val_acc": 0.9149
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.26771613507270814,
+      "val_loss": 0.2916518104553223,
+      "val_acc": 0.9174
+    }
+  ]
+}
